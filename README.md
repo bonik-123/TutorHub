@@ -538,6 +538,21 @@ After applying the SQL changes and restarting the application, the Sessions and 
 
 **Institution:** USTP Villanueva Campus
 
-**APK Build Status:** Pending EAS Build generation and verification.
+### Android APK Build Status
+
+**Status: Successfully Built, Installed, and Tested**
+
+TutorHub has been successfully built as an Android APK using Expo Application Services (EAS Build).
+
+- **Platform:** Android
+- **Build Profile:** Preview
+- **Build Type:** APK
+- **Installation:** Successfully installed on an Android device.
+- **Application Status:** Running successfully.
+- **Backend:** Successfully connected to Supabase.
+
+The installed application was tested to verify that it launches correctly, authenticates users, retrieves tutoring sessions, and supports the main application features.
+
+**EAS Build Link:** https://expo.dev/accounts/bonikbacus/projects/tutorhub/builds/3882101e-a4af-4e6f-92e9-c64562f124a0
 
 ---
